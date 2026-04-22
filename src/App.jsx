@@ -1,11 +1,18 @@
 
 import './App.css'
+import Navbar from './components/Navbar'
+import ItemsListContainer from './components/ItemsListContainer'
 
-function App() {
+function App( ) {
+/*   const data = {
+    saludo: "bienvenidos a mi app",
+    alumno: "Camila"
+  } */
 
   return (
     <>
-      <h1>Hola chicos</h1>
+      <Navbar/>
+      <ItemsListContainer saludo="Bienvenidos a mi app" alumno = "Vito"/>
     </>
   )
 }
